@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Devin Gao</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #e5e5e5;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 0 3rem;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #a3a3a3;
+            font-weight: 300;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #262626;
+        }
+
+        p {
+            color: #d4d4d4;
+            margin-bottom: 1rem;
+            font-weight: 300;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: #1a1a2e;
+            border: 1px solid #2d2d44;
+            color: #a78bfa;
+            padding: 0.4rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.85rem;
+            font-weight: 400;
+            transition: all 0.2s ease;
+        }
+
+        .skill-tag:hover {
+            background: #2d2d44;
+            border-color: #a78bfa;
+        }
+
+        .projects {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .project-card {
+            background: #141414;
+            border: 1px solid #262626;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            transition: all 0.2s ease;
+        }
+
+        .project-card:hover {
+            border-color: #404040;
+            transform: translateY(-2px);
+        }
+
+        .project-card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-card p {
+            font-size: 0.9rem;
+            color: #a3a3a3;
+            margin-bottom: 0;
+        }
+
+        .links {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            padding: 2rem 0;
+        }
+
+        .links a {
+            color: #a78bfa;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        .links a:hover {
+            color: #c4b5fd;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: #525252;
+            font-size: 0.85rem;
+            border-top: 1px solid #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="avatar">D</div>
+            <h1>Devin Gao</h1>
+            <p class="subtitle">Software Engineer &amp; Builder</p>
+        </header>
+
+        <section>
+            <h2>About</h2>
+            <p>
+                Hi! I'm Devin, a software engineer who loves building things. 
+                I'm passionate about clean code, great user experiences, and 
+                solving interesting problems with technology.
+            </p>
+            <p>
+                When I'm not coding, you can find me exploring new technologies, 
+                reading about system design, or working on side projects.
+            </p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills">
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Next.js</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">HTML/CSS</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">REST APIs</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>Personal Website</h3>
+                    <p>This very site! A clean, minimal personal portfolio built with vanilla HTML, CSS, and deployed on Vercel.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Coming Soon</h3>
+                    <p>More projects are on the way. Stay tuned for exciting builds and experiments.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="links">
+            <a href="https://github.com/devingao2017" target="_blank">GitHub</a>
+            <a href="mailto:devingao2017@gmail.com">Email</a>
+        </div>
+
+        <footer>
+            &copy; 2026 Devin Gao. Built with care.
+        </footer>
+    </div>
+</body>
+</html>
